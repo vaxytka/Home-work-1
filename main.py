@@ -1,0 +1,1 @@
+print("Hello, Kaplun Maksym!")
